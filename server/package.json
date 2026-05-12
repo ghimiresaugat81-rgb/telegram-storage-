@@ -1,0 +1,17 @@
+{
+  "name": "telegram-drive-server",
+  "version": "1.0.0",
+  "description": "Express backend for Telegram Drive web",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "telegram": "^2.26.22",
+    "big-integer": "^1.6.52"
+  }
+}
